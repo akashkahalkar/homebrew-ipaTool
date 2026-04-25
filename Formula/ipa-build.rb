@@ -9,10 +9,7 @@ class IpaBuild < Formula
   license "MIT"
   head "https://github.com/akashkahalkar/ipaTool.git", branch: "main"
 
-  bottle :unneeded
-
   depends_on xcode: ["15.0", :build]
-  depends_on :macos
 
   def install
     system "swift", "build", "--configuration", "release", "--disable-sandbox"
