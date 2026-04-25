@@ -1,18 +1,20 @@
 # homebrew-ipaTool
 
-A [Homebrew](https://brew.sh) tap for [ipaTool](https://github.com/akashkahalkar/ipaTool) — a macOS CLI tool to generate iOS IPA builds with upload support.
+A [Homebrew](https://brew.sh) tap for [ipaTool](https://github.com/akashkahalkar/ipaTool) — a macOS CLI tool to generate and upload iOS IPA builds.
+
+> **Note:** The formula is named `ipa-build` and the binary is installed as `ipa-build` to avoid a naming conflict with the unrelated [`ipatool`](https://formulae.brew.sh/formula/ipatool) formula in Homebrew core (an App Store downloader).
 
 ## Install
 
 ```sh
 brew tap akashkahalkar/ipatool
-brew install ipatool
+brew install ipa-build
 ```
 
 ## Usage
 
 ```sh
-ipaTool --help
+ipa-build --help
 ```
 
 **Features:**
@@ -23,13 +25,13 @@ ipaTool --help
 ## Upgrade
 
 ```sh
-brew upgrade ipatool
+brew upgrade ipa-build
 ```
 
 ## Uninstall
 
 ```sh
-brew uninstall ipatool
+brew uninstall ipa-build
 brew untap akashkahalkar/ipatool
 ```
 
